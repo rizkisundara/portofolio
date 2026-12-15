@@ -7,7 +7,10 @@ import Approach from "../components/v5/Approach";
 import { origin } from "./path";
 import { pageMetadata, portfolioDescription, portfolioTitle, profileSchema } from "./seo";
 
-export const metadata = pageMetadata(portfolioTitle, portfolioDescription, origin);
+export const metadata = {
+  ...pageMetadata(portfolioTitle, portfolioDescription, origin),
+  verification: { google: "aKI0xCAAwIzEV1HSHIzXPk00KZBb15c2S6v7-FHsgxw" },
+};
 
 export default function Portfolio(){
  return <div id="landing">
