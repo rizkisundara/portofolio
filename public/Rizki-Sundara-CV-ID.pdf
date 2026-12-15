@@ -1,0 +1,148 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [46 727 167.85 740] /Border [0 0 0] /A << /S /URI /URI (mailto:rizki.sundara.rs@gmail.com) >> >> << /Type /Annot /Subtype /Link /Rect [188.85 727 226.64999999999998 740] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/rizki-sundara-582b28258/) >> >> << /Type /Annot /Subtype /Link /Rect [247.64999999999998 727 280.99 740] /Border [0 0 0] /A << /S /URI /URI (https://github.com/rizkisundara) >> >> << /Type /Annot /Subtype /Link /Rect [301.99 727 348.68 740] /Border [0 0 0] /A << /S /URI /URI (https://rizkisundara.github.io/portofolio/) >> >>] >>
+endobj
+6 0 obj
+<< /Length 4818 >>
+stream
+0.00 0.00 0.00 RG 3 w 46 806 m 102 806 l S
+BT /B 29 Tf 0.00 0.00 0.00 rg 46 772 Td (Rizki Sundara) Tj ET
+BT /B 14 Tf 0.00 0.00 0.00 rg 46 750 Td (Full Stack Software Engineer) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 46 729 Td (rizki.sundara.rs@gmail.com) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 188.85 729 Td (LinkedIn) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 247.64999999999998 729 Td (GitHub) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 301.99 729 Td (Portofolio) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 694 Td (PROFIL PROFESIONAL) Tj ET
+0.00 0.00 0.00 RG 0.7 w 189 698 m 549 698 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 665 Td (Full Stack Software Engineer dengan pengalaman lebih dari dua tahun mengembangkan aplikasi) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 649 Td (perbankan dan asuransi kesehatan. Saya membangun REST API dengan C# dan Go, menulis query) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 633 Td (SQL Server, dan mengembangkan dashboard untuk tim operasional. Di proyek Trakindo, saya ikut) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 617 Td (menyatukan proses approval dari beberapa aplikasi dalam satu dashboard.) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 588 Td (KEAHLIAN TEKNIS) Tj ET
+0.00 0.00 0.00 RG 0.7 w 164 592 m 549 592 l S
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 563 Td (Backend) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 563 Td (C#, .NET, ASP.NET Core MVC, Go \(Golang\), Fiber, REST API, JWT) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 544 Td (Frontend) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 544 Td (JavaScript, TypeScript, React, Next.js, Razor, jQuery, Tailwind CSS) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 525 Td (Database & ORM) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 525 Td (SQL Server, PostgreSQL, Entity Framework Core, Dapper, Prisma) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 506 Td (Cloud & deployment) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 506 Td (AWS \(Amazon EC2, Amazon S3\), Docker, IIS, Vercel) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 487 Td (Tools & testing) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 487 Td (Git, Bitbucket, Jira, Vitest, Playwright, unit testing, SIT, UAT) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 458 Td (PENGALAMAN KERJA) Tj ET
+0.00 0.00 0.00 RG 0.7 w 183 462 m 549 462 l S
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 430 Td (Application Developer)     Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 453 430 Td (Feb 2026 - Sekarang) Tj ET
+BT /B 10.5 Tf 0.00 0.00 0.00 rg 46 412 Td (Penugasan proyek di PT Bank Negara Indonesia \(Persero\) Tbk) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 392.5 m 53 392.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 389 Td (Mengembangkan modul transaksi dan approval berjenjang untuk aplikasi internal bank. Tim) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 373 Td (operasional dapat memantau status transaksi pada setiap tahap persetujuan.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 353.5 m 53 353.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 350 Td (Membangun REST API dengan C# dan ASP.NET Core serta mengembangkan tampilan web) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 334 Td (menggunakan Razor, JavaScript, dan jQuery.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 314.5 m 53 314.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 311 Td (Mengintegrasikan aplikasi dengan UiPath Orchestrator untuk menjalankan proses otomatis dari) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 295 Td (aplikasi perbankan.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 275.5 m 53 275.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 272 Td (Menelusuri penyebab bug, menguji perbaikan, dan menangani deployment. Menyusun spesifikasi) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 256 Td (fungsional dan teknis \(FSD dan TSD\) untuk fitur yang dikembangkan.) Tj ET
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 228 Td (Full Stack Developer) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 453 228 Td (Nov 2025 - Jan 2026) Tj ET
+BT /B 10.5 Tf 0.00 0.00 0.00 rg 46 210 Td (PT IForce  |  Klien: Trakindo) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 190.5 m 53 190.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 187 Td (Mengembangkan dashboard yang memungkinkan pengguna meninjau pengajuan, memantau) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 171 Td (status approval secara real time, dan melihat riwayat aktivitas dengan satu kali login.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 151.5 m 53 151.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 148 Td (Menghubungkan dashboard dengan aplikasi lain melalui REST API serta mengoptimalkan query) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 132 Td (SQL Server untuk mengambil data pengajuan.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 112.5 m 53 112.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 109 Td (Mengimplementasikan autentikasi dan otorisasi untuk mengatur akses pengguna ke fitur dan) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 93 Td (data pengajuan.) Tj ET
+0.00 0.00 0.00 RG 0.8 w 46 47 m 549 47 l S
+BT /R 9 Tf 0.00 0.00 0.00 rg 46 29 Td (Rizki Sundara   /   Full Stack Software Engineer) Tj ET
+BT /B 9 Tf 0.00 0.00 0.00 rg 520 29 Td (1 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [159 478 314.09000000000003 491] /Border [0 0 0] /A << /S /URI /URI (https://catatin-henna.vercel.app/) >> >> << /Type /Annot /Subtype /Link /Rect [159 368 287.95 381] /Border [0 0 0] /A << /S /URI /URI (https://lagakami.vercel.app/) >> >>] >>
+endobj
+8 0 obj
+<< /Length 3956 >>
+stream
+BT /B 15 Tf 0.00 0.00 0.00 rg 46 792 Td (Rizki Sundara) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 407 792 Td (Full Stack Software Engineer) Tj ET
+0.00 0.00 0.00 RG 0.8 w 46 780 m 549 780 l S
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 751 Td (Full Stack .NET Developer) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 452 751 Td (Apr 2024 - Nov 2025) Tj ET
+BT /B 10.5 Tf 0.00 0.00 0.00 rg 46 733 Td (PT Syntech Mitra Integrasi) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 713.5 m 53 713.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 710 Td (Mengembangkan aplikasi asuransi kesehatan dengan .NET Core MVC untuk pengelolaan polis,) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 694 Td (kepesertaan, dan klaim rawat inap maupun rawat jalan.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 674.5 m 53 674.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 671 Td (Membangun dan mengoptimalkan REST API dengan .NET dan Go untuk empat modul) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 655 Td (penanganan pasien: Admission, Assessment, Billing, dan Discharge.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 635.5 m 53 635.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 632 Td (Menulis API dengan Go agar petugas klinik dan rumah sakit mitra dapat mengecek manfaat) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 616 Td (asuransi serta mendaftarkan kunjungan pasien.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 596.5 m 53 596.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 593 Td (Mengembangkan service .NET untuk mengambil dan mentransformasi data dari beberapa API) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 577 Td (eksternal serta mengotomatiskan sinkronisasi data antarsistem.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 557.5 m 53 557.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 554 Td (Menerapkan autentikasi dan otorisasi berbasis JWT serta menyiapkan konfigurasi Docker dan IIS) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 538 Td (untuk deployment aplikasi.) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 509 Td (PROYEK PRIBADI) Tj ET
+0.00 0.00 0.00 RG 0.7 w 159 513 m 549 513 l S
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 480 Td (Catatin) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 159 480 Td (https://catatin-henna.vercel.app/) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 457 Td (Aplikasi keuangan pribadi untuk mengelola saldo beberapa dompet, transfer, dan anggaran bulanan.) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 441 Td (Saya menerapkan ledger dan idempotency agar pengiriman ulang request tidak mencatat) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 425 Td (transaksi yang sama dua kali.) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 405 Td (Next.js, TypeScript, PostgreSQL, Supabase, Vitest, Playwright) Tj ET
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 370 Td (LAGAKAMI) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 159 370 Td (https://lagakami.vercel.app/) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 347 Td (Platform turnamen voli untuk pendaftaran tim, penjadwalan, dan pencatatan skor. Saya) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 331 Td (mengembangkan algoritma pengundian bagan yang mempertimbangkan afiliasi tim dan menangani) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 315 Td (tim yang langsung lolos ke babak berikutnya \(bye\).) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 295 Td (Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 254 Td (PENDIDIKAN DAN PELATIHAN) Tj ET
+0.00 0.00 0.00 RG 0.7 w 228 258 m 549 258 l S
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 226 Td (S1 Teknik Elektro) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 305 226 Td (Universitas Pendidikan Indonesia) Tj ET
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 191 Td (.NET Developer Trainee) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 455 191 Td (Okt 2023 - Jan 2024) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 168 Td (PT XSIS Mitra Utama  |  Pengembangan aplikasi web rumah sakit dengan .NET 6 dan SQL Server.) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 136 Td (Bahasa: Indonesia dan Inggris) Tj ET
+0.00 0.00 0.00 RG 0.8 w 46 47 m 549 47 l S
+BT /R 9 Tf 0.00 0.00 0.00 rg 46 29 Td (Rizki Sundara   /   Full Stack Software Engineer) Tj ET
+BT /B 9 Tf 0.00 0.00 0.00 rg 520 29 Td (2 / 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000001062 00000 n 
+0000005931 00000 n 
+0000006352 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10359
+%%EOF

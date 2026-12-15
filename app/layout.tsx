@@ -1,13 +1,20 @@
-import type { Metadata, Viewport } from "next";
-import type { ReactNode } from "react";
-const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
-export const metadata: Metadata = {
-  title: "Rizki Sundara — Full Stack Software Engineer",
-  description: "Rizki Sundara, Full Stack Software Engineer di Jakarta. Berpengalaman mengembangkan aplikasi perbankan dan asuransi kesehatan dengan .NET, Go, dan SQL Server.",
-  openGraph: { title: "Rizki Sundara — Software Engineer", description: "Rizki Sundara, Full Stack Software Engineer di Jakarta. Berpengalaman mengembangkan aplikasi perbankan dan asuransi kesehatan dengan .NET, Go, dan SQL Server.", type: "website", locale: "id_ID", siteName: "Rizki Sundara" },
-  robots: { index: true, follow: true },
-};
-export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#f9fafc" };
-export default function RootLayout({ children }: {children: ReactNode}) {
-  return <html lang="id" suppressHydrationWarning><head><link rel="stylesheet" href={base + "/style.css"} /></head><body>{children}</body></html>;
+import type {Metadata} from "next";
+import type {ReactNode} from "react";
+import Script from "next/script";
+import Header from "../components/v5/Header";
+import Footer from "../components/v5/Footer";
+import {base, origin} from "./path";
+const title="Rizki Sundara — Full Stack Software Engineer";
+const description="Portofolio Rizki Sundara. Pengembangan aplikasi perbankan dan asuransi kesehatan dengan .NET, Go, dan SQL Server.";
+export const metadata:Metadata={metadataBase:new URL(origin),title,description,alternates:{canonical:origin},openGraph:{title,description,type:'website',images:[origin+'social.png']},twitter:{card:'summary_large_image',title,description,images:[origin+'social.png']}};
+export default function Layout({children}:{children:ReactNode}){
+ return <html lang="id" suppressHydrationWarning>
+  <head><link rel="stylesheet" href={base+'/v5.css'}/></head>
+  <body itemScope itemType="https://schema.org/Person">
+    <meta itemProp="name" content="Rizki Sundara"/>
+    <meta itemProp="jobTitle" content="Full Stack Software Engineer"/>
+    <Header/><main>{children}</main><Footer/>
+    <Script src={base+'/v5.js'} strategy="afterInteractive"/>
+  </body>
+ </html>
 }

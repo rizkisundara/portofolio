@@ -1,14 +1,16 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-import Script from "next/script";
-
-export default function Home() {
-  const markup = readFileSync(join(process.cwd(), "components", "portfolio-v4.html"), "utf8");
-  const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
-  return (
-    <>
-      <div style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: markup }} />
-      <Script src={base + "/app.js"} strategy="afterInteractive" />
-    </>
-  );
+import Hero from "../components/v5/Hero";
+import About from "../components/v5/About";
+import Projects from "../components/v5/Projects";
+import Career from "../components/v5/Career";
+import Skills from "../components/v5/Skills";
+import Approach from "../components/v5/Approach";
+export default function Portfolio(){
+ return <div id="landing">
+   <Hero/>
+   <About/>
+   <Projects/>
+   <Career/>
+   <Skills/>
+   <Approach/>
+ </div>
 }

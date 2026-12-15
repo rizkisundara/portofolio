@@ -1,0 +1,146 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [46 727 167.85 740] /Border [0 0 0] /A << /S /URI /URI (mailto:rizki.sundara.rs@gmail.com) >> >> << /Type /Annot /Subtype /Link /Rect [188.85 727 226.64999999999998 740] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/rizki-sundara-582b28258/) >> >> << /Type /Annot /Subtype /Link /Rect [247.64999999999998 727 280.99 740] /Border [0 0 0] /A << /S /URI /URI (https://github.com/rizkisundara) >> >> << /Type /Annot /Subtype /Link /Rect [301.99 727 343.12 740] /Border [0 0 0] /A << /S /URI /URI (https://rizkisundara.github.io/portofolio/) >> >>] >>
+endobj
+6 0 obj
+<< /Length 4668 >>
+stream
+0.00 0.00 0.00 RG 3 w 46 806 m 102 806 l S
+BT /B 29 Tf 0.00 0.00 0.00 rg 46 772 Td (Rizki Sundara) Tj ET
+BT /B 14 Tf 0.00 0.00 0.00 rg 46 750 Td (Full Stack Software Engineer) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 46 729 Td (rizki.sundara.rs@gmail.com) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 188.85 729 Td (LinkedIn) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 247.64999999999998 729 Td (GitHub) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 301.99 729 Td (Portfolio) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 694 Td (PROFESSIONAL SUMMARY) Tj ET
+0.00 0.00 0.00 RG 0.7 w 215 698 m 549 698 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 665 Td (Full Stack Software Engineer with over two years of experience building banking and health) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 649 Td (insurance applications. I develop REST APIs in C# and Go, write SQL Server queries and build) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 633 Td (dashboards for operations teams. At Trakindo, I helped bring approval requests from multiple) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 617 Td (applications into a single dashboard.) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 588 Td (TECHNICAL SKILLS) Tj ET
+0.00 0.00 0.00 RG 0.7 w 170 592 m 549 592 l S
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 563 Td (Backend) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 563 Td (C#, .NET, ASP.NET Core MVC, Go \(Golang\), Fiber, REST API, JWT) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 544 Td (Frontend) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 544 Td (JavaScript, TypeScript, React, Next.js, Razor, jQuery, Tailwind CSS) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 525 Td (Databases & ORMs) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 525 Td (SQL Server, PostgreSQL, Entity Framework Core, Dapper, Prisma) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 506 Td (Cloud & deployment) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 506 Td (AWS \(Amazon EC2, Amazon S3\), Docker, IIS, Vercel) Tj ET
+BT /B 10 Tf 0.00 0.00 0.00 rg 46 487 Td (Tools & testing) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 171 487 Td (Git, Bitbucket, Jira, Vitest, Playwright, unit testing, SIT, UAT) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 458 Td (WORK EXPERIENCE) Tj ET
+0.00 0.00 0.00 RG 0.7 w 175 462 m 549 462 l S
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 430 Td (Application Developer) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 461 430 Td (Feb 2026 - Present) Tj ET
+BT /B 10.5 Tf 0.00 0.00 0.00 rg 46 412 Td (Project assignment at PT Bank Negara Indonesia \(Persero\) Tbk) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 392.5 m 53 392.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 389 Td (Build transaction and multilevel approval features for an internal banking application that lets) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 373 Td (operations staff track the status of each transaction.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 353.5 m 53 353.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 350 Td (Develop REST APIs in C# and ASP.NET Core and build the web interface with Razor,) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 334 Td (JavaScript and jQuery.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 314.5 m 53 314.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 311 Td (Integrate the banking application with UiPath Orchestrator to trigger automated processes.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 291.5 m 53 291.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 288 Td (Diagnose defects, test fixes and deploy releases. Document feature requirements and) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 272 Td (implementation details in functional and technical specifications \(FSD and TSD\).) Tj ET
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 244 Td (Full Stack Developer) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 453 244 Td (Nov 2025 - Jan 2026) Tj ET
+BT /B 10.5 Tf 0.00 0.00 0.00 rg 46 226 Td (PT IForce  |  Client: Trakindo) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 206.5 m 53 206.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 203 Td (Built dashboard features that let users review requests, track approval status in real time and) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 187 Td (check activity history with a single sign-in.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 167.5 m 53 167.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 164 Td (Connected the dashboard to other applications through REST APIs and optimized SQL Server) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 148 Td (queries for retrieving approval requests.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 128.5 m 53 128.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 125 Td (Implemented authentication and authorization to control access to approval features and) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 109 Td (request data.) Tj ET
+0.00 0.00 0.00 RG 0.8 w 46 47 m 549 47 l S
+BT /R 9 Tf 0.00 0.00 0.00 rg 46 29 Td (Rizki Sundara   /   Full Stack Software Engineer) Tj ET
+BT /B 9 Tf 0.00 0.00 0.00 rg 520 29 Td (1 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R /Annots [<< /Type /Annot /Subtype /Link /Rect [159 478 314.09000000000003 491] /Border [0 0 0] /A << /S /URI /URI (https://catatin-henna.vercel.app/) >> >> << /Type /Annot /Subtype /Link /Rect [159 368 287.95 381] /Border [0 0 0] /A << /S /URI /URI (https://lagakami.vercel.app/) >> >>] >>
+endobj
+8 0 obj
+<< /Length 3822 >>
+stream
+BT /B 15 Tf 0.00 0.00 0.00 rg 46 792 Td (Rizki Sundara) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 407 792 Td (Full Stack Software Engineer) Tj ET
+0.00 0.00 0.00 RG 0.8 w 46 780 m 549 780 l S
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 751 Td (Full Stack .NET Developer) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 452 751 Td (Apr 2024 - Nov 2025) Tj ET
+BT /B 10.5 Tf 0.00 0.00 0.00 rg 46 733 Td (PT Syntech Mitra Integrasi) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 713.5 m 53 713.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 710 Td (Built .NET Core MVC features for managing health insurance policies, member enrollment and) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 694 Td (inpatient and outpatient claims.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 674.5 m 53 674.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 671 Td (Built and optimized REST APIs in .NET and Go for four patient care modules: admission,) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 655 Td (assessment, billing and discharge.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 635.5 m 53 635.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 632 Td (Developed Go APIs that let partner clinics and hospitals verify insurance benefits and register) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 616 Td (patient visits.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 596.5 m 53 596.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 593 Td (Developed a .NET service to extract and transform data from multiple external APIs and) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 577 Td (automated data synchronization across systems.) Tj ET
+0.00 0.00 0.00 RG 1.9 w 46 557.5 m 53 557.5 l S
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 554 Td (Implemented JWT-based authentication and authorization and configured Docker and IIS for) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 61 538 Td (application deployment.) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 509 Td (PERSONAL PROJECTS) Tj ET
+0.00 0.00 0.00 RG 0.7 w 190 513 m 549 513 l S
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 480 Td (Catatin) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 159 480 Td (https://catatin-henna.vercel.app/) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 457 Td (Built a personal finance app for managing multiple wallets, transfers and monthly budgets. I) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 441 Td (implemented a transaction ledger and idempotent writes so a retried request cannot create a) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 425 Td (duplicate transaction.) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 405 Td (Next.js, TypeScript, PostgreSQL, Supabase, Vitest, Playwright) Tj ET
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 370 Td (LAGAKAMI) Tj ET
+BT /R 10 Tf 0.00 0.30 0.70 rg 159 370 Td (https://lagakami.vercel.app/) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 347 Td (Built a volleyball tournament platform for registration, scheduling and scoring. I wrote the bracket) Tj ET
+BT /R 11 Tf 0.00 0.00 0.00 rg 46 331 Td (generator to account for team affiliations and assign byes when the first round has unfilled slots.) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 311 Td (Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL) Tj ET
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 270 Td (EDUCATION AND TRAINING) Tj ET
+0.00 0.00 0.00 RG 0.7 w 217 274 m 549 274 l S
+BT /B 11 Tf 0.00 0.00 0.00 rg 46 242 Td (Bachelor's degree in Electrical Engineering) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 305 242 Td (Universitas Pendidikan Indonesia) Tj ET
+BT /B 13 Tf 0.00 0.00 0.00 rg 46 207 Td (.NET Developer Trainee) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 455 207 Td (Oct 2023 - Jan 2024) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 184 Td (PT XSIS Mitra Utama  |  Built a hospital web application using .NET 6 and SQL Server.) Tj ET
+BT /R 10 Tf 0.00 0.00 0.00 rg 46 152 Td (Languages: Indonesian and English) Tj ET
+0.00 0.00 0.00 RG 0.8 w 46 47 m 549 47 l S
+BT /R 9 Tf 0.00 0.00 0.00 rg 46 29 Td (Rizki Sundara   /   Full Stack Software Engineer) Tj ET
+BT /B 9 Tf 0.00 0.00 0.00 rg 520 29 Td (2 / 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000001062 00000 n 
+0000005781 00000 n 
+0000006202 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10075
+%%EOF
