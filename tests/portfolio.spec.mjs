@@ -19,7 +19,7 @@ for(const width of [320,360,390,430,768,1024,1366,1440,1920,2560]){
    await page.locator('header [data-cv]').click()
    await expect(page.locator('dialog a[download]')).toHaveCount(2)
    await page.keyboard.press('Escape')
-   await page.locator('[data-project="approval"]').click()
+   await page.locator('[data-project="approval"] .project-detail').click()
    await page.reload()
    await expect(page.locator('.study h1')).toHaveText('Centralized Approval')
    await expect(page.locator('html')).toHaveAttribute('lang','en')

@@ -19,6 +19,12 @@ function Visual({p}:{p:Project}){
 function Client({p}:{p:Project}){
  return <div className="meta">{p.demo?<Text value={['Proyek pribadi','Personal project']}/>:p.client}</div>
 }
+function AppLink({p}:{p:Project}){
+  return p.demo && <a className="pill project-app" href={p.demo} target="_blank" rel="noopener noreferrer">
+    <Text value={['Buka aplikasi ↗','Open app ↗']}/>
+  </a>;
+}
+
 export default function Projects(){
  return <section className="block wrap" id="projects">
    <div className="heading">
@@ -30,12 +36,21 @@ export default function Projects(){
     </div>
    </div>
    <div className="grid">{projects.map(p=>
-     <a key={p.slug} className="card" data-kind={p.demo?'personal':'enterprise'} data-project={p.slug} data-stack={p.stack.join('|')} href={base+'/projects/'+p.slug+'/'}>
+     <article key={p.slug} className="card" data-kind={p.demo?'personal':'enterprise'} data-project={p.slug} data-stack={p.stack.join('|')}>
        <Visual p={p}/><Client p={p}/><h3>{p.title}</h3>
        <p><Text value={p.context}/></p>
        <div className="tags">{p.stack.slice(0,3).map(t=><small key={t}>{t}</small>)}</div>
-       <strong><Text value={['Baca studi kasus','Read case study']}/></strong>
-     </a>
+       <div className="project-actions">
+         <a className="project-detail" href={base+'/projects/'+p.slug+'/'}>
+           <Text value={['Baca studi kasus','Read case study']}/>
+           <span className="sr-only"> — {p.title}</span>
+         </a>
+         <AppLink p={p}/>
+         {p.videoId && <a className="pill outline project-video" href={base+'/projects/'+p.slug+'/#video'}>
+           <Text value={['▶ Putar video','▶ Play video']}/>
+         </a>}
+       </div>
+     </article>
    )}</div>
  </section>
 }
@@ -44,6 +59,10 @@ export function CaseStudy({p}:{p:Project}){
  return <article className="study wrap" id="home">
    <div className="social"><a href={base+'/#projects'}><Text value={['Semua proyek','All projects']}/></a></div>
    <Client p={p}/><h1>{p.title}</h1>
+   {p.demo && <div className="project-actions">
+     <AppLink p={p}/>
+     {p.videoId && <a className="pill outline" href="#video"><Text value={['▶ Putar video','▶ Play video']}/></a>}
+   </div>}
    <div className="studygrid"><div>
      <h3><Text value={['Konteks','Context']}/></h3><p><Text value={p.context}/></p>
      <h3><Text value={['Kontribusi saya','My contribution']}/></h3><p><Text value={p.contribution}/></p>
@@ -52,9 +71,18 @@ export function CaseStudy({p}:{p:Project}){
      <div className="flow">{p.steps.map(s=><b key={s[1]}><Text value={s}/></b>)}</div>
      <p>{p.stack.join(' · ')}</p>
    </div></div>
+   {p.videoId && <section id="video" className="video-demo" aria-labelledby="video-title">
+     <h2 id="video-title"><Text value={['Demo Catatin','Catatin demo']}/></h2>
+     <iframe title="Catatin demo video" loading="lazy"
+       src={'https://www.youtube-nocookie.com/embed/'+p.videoId+'?playsinline=1'}
+       allow="encrypted-media; picture-in-picture; web-share"
+       referrerPolicy="strict-origin-when-cross-origin"
+       allowFullScreen />
+     <p><a href={'https://www.youtube.com/shorts/'+p.videoId} target="_blank" rel="noopener noreferrer">
+       <Text value={['Tonton di YouTube ↗','Watch on YouTube ↗']}/>
+     </a></p>
+   </section>}
    <div className="buttons">
-     {p.demo&&<a href={p.demo} className="pill"><Text value={['Buka aplikasi','Live app']}/></a>}
-     {p.slug==='catatin'&&<a className="pill outline" href="https://www.youtube.com/shorts/zu1wbPhqa2g"><Text value={['Tonton video','Watch video']}/></a>}
      <a href={base+'/projects/'+next.slug+'/'} className="pill outline"><Text value={['Proyek berikutnya','Next project']}/></a>
    </div>
  </article>

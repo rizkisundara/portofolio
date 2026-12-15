@@ -1,7 +1,7 @@
 export type Pair = readonly [id: string, en: string];
 export interface Project {
   slug:string; client:string; title:string; stack:string[];
-  context:Pair; contribution:Pair; result:Pair; steps:Pair[]; demo?:string;
+  context:Pair; contribution:Pair; result:Pair; steps:Pair[]; demo?:string; videoId?:string;
 }
 export const projects: Project[] = [
   {
@@ -119,7 +119,8 @@ export const projects: Project[] = [
         "Balance"
       ]
     ],
-    "demo": "https://catatin-henna.vercel.app/"
+    "demo": "https://catatin-henna.vercel.app/",
+    "videoId": "zu1wbPhqa2g"
   },
   {
     "slug": "lagakami",
