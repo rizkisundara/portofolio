@@ -1,4 +1,6 @@
 import { base } from "../../app/path";
+import { projects } from "./data";
+
 export default function Skills() {
   return <>
     <section className="block wrap split" id="skills">
@@ -13,13 +15,12 @@ export default function Skills() {
       <button data-skill="PostgreSQL" aria-pressed="false">PostgreSQL</button>
       <button data-skill="Prisma" aria-pressed="false">Prisma</button></div>
       <div id="matches" aria-live="polite">
-      <a className="match" href={base + "/projects/banking/"}>Banking Operations</a>
-      <a className="match" href={base + "/projects/approval/"}>Centralized Approval</a>
-      <a className="match" href={base + "/projects/catatin/"}>Catatin</a>
-      <a className="match" href={base + "/projects/lagakami/"}>LAGAKAMI</a>
-      <a className="match" href={base + "/projects/medical/"}>Medical Case Management</a>
-      <a className="match" href={base + "/projects/insurance/"}>Health Insurance Claims</a>
-      <a className="match" href={base + "/projects/provider/"}>Healthcare Provider Portal</a></div></div>
+        {projects.map(project => (
+          <a key={project.slug} className="match" href={base + "/projects/" + project.slug + "/"}>
+            {project.title}
+          </a>
+        ))}
+      </div></div>
       <div className="stack">
       <div><b>Backend</b>
       <p>C# · .NET · Go · Fiber · REST API · LINQ</p></div>

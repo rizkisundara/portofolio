@@ -5,82 +5,6 @@ export interface Project {
 }
 export const projects: Project[] = [
   {
-    "slug": "banking",
-    "client": "BNI",
-    "title": "Banking Operations",
-    "stack": [
-      "C#",
-      "ASP.NET Core",
-      "SQL Server",
-      "EF Core",
-      "JavaScript",
-      "jQuery",
-      "UiPath"
-    ],
-    "context": [
-      "Tim operasional perlu melacak posisi transaksi di setiap tahap persetujuan.",
-      "Operations staff need to see where a transaction stands at each approval step."
-    ],
-    "contribution": [
-      "Saya mengembangkan halaman monitoring dengan Razor dan JavaScript serta REST API dengan C#. Untuk pekerjaan rutin, saya menghubungkan aplikasi dengan UiPath Orchestrator.",
-      "I built the monitoring interface with Razor and JavaScript, developed REST APIs in C# and integrated the application with UiPath Orchestrator for routine tasks."
-    ],
-    "result": [
-      "Tim dapat memeriksa status transaksi dan melihat tahap persetujuan yang masih berjalan. Saya juga menguji perubahan dan menyiapkan dokumentasi untuk rilis.",
-      "Staff can check the current status and see which approval is pending. I also tested changes and prepared release documentation."
-    ],
-    "steps": [
-      [
-        "Transaksi",
-        "Transaction"
-      ],
-      [
-        "Review",
-        "Review"
-      ],
-      [
-        "Approval",
-        "Approval"
-      ]
-    ]
-  },
-  {
-    "slug": "approval",
-    "client": "Trakindo • PT IForce",
-    "title": "Centralized Approval",
-    "stack": [
-      "REST API",
-      "SQL Server",
-      "Authentication"
-    ],
-    "context": [
-      "Sebelumnya, pengguna harus login ke beberapa aplikasi untuk memeriksa pengajuan.",
-      "Reviewers used to sign in to multiple applications to check requests."
-    ],
-    "contribution": [
-      "Bersama tim IForce, saya menyatukan daftar pengajuan di satu dashboard. Saya menulis query SQL Server, mengintegrasikan REST API, serta menangani autentikasi dan hak akses.",
-      "At IForce I helped combine requests in one dashboard. I wrote SQL Server queries, integrated REST APIs and handled sign-in and access controls."
-    ],
-    "result": [
-      "Dengan satu kali login, pengguna bisa meninjau pengajuan, memantau status secara real time, dan melihat riwayat approval.",
-      "With one sign-in, reviewers can check requests, track status in real time and review approval history."
-    ],
-    "steps": [
-      [
-        "Aplikasi",
-        "Apps"
-      ],
-      [
-        "Dashboard",
-        "Dashboard"
-      ],
-      [
-        "Riwayat",
-        "History"
-      ]
-    ]
-  },
-  {
     "slug": "catatin",
     "client": "Personal",
     "title": "Catatin",
@@ -161,6 +85,82 @@ export const projects: Project[] = [
       ]
     ],
     "demo": "https://lagakami.vercel.app/"
+  },
+  {
+    "slug": "banking",
+    "client": "BNI",
+    "title": "Banking Operations",
+    "stack": [
+      "C#",
+      "ASP.NET Core",
+      "SQL Server",
+      "EF Core",
+      "JavaScript",
+      "jQuery",
+      "UiPath"
+    ],
+    "context": [
+      "Tim operasional perlu melacak posisi transaksi di setiap tahap persetujuan.",
+      "Operations staff need to see where a transaction stands at each approval step."
+    ],
+    "contribution": [
+      "Saya mengembangkan halaman monitoring dengan Razor dan JavaScript serta REST API dengan C#. Untuk pekerjaan rutin, saya menghubungkan aplikasi dengan UiPath Orchestrator.",
+      "I built the monitoring interface with Razor and JavaScript, developed REST APIs in C# and integrated the application with UiPath Orchestrator for routine tasks."
+    ],
+    "result": [
+      "Tim dapat memeriksa status transaksi dan melihat tahap persetujuan yang masih berjalan. Saya juga menguji perubahan dan menyiapkan dokumentasi untuk rilis.",
+      "Staff can check the current status and see which approval is pending. I also tested changes and prepared release documentation."
+    ],
+    "steps": [
+      [
+        "Transaksi",
+        "Transaction"
+      ],
+      [
+        "Review",
+        "Review"
+      ],
+      [
+        "Approval",
+        "Approval"
+      ]
+    ]
+  },
+  {
+    "slug": "approval",
+    "client": "Trakindo • PT IForce",
+    "title": "Centralized Approval",
+    "stack": [
+      "REST API",
+      "SQL Server",
+      "Authentication"
+    ],
+    "context": [
+      "Sebelumnya, pengguna harus login ke beberapa aplikasi untuk memeriksa pengajuan.",
+      "Reviewers used to sign in to multiple applications to check requests."
+    ],
+    "contribution": [
+      "Bersama tim IForce, saya menyatukan daftar pengajuan di satu dashboard. Saya menulis query SQL Server, mengintegrasikan REST API, serta menangani autentikasi dan hak akses.",
+      "At IForce I helped combine requests in one dashboard. I wrote SQL Server queries, integrated REST APIs and handled sign-in and access controls."
+    ],
+    "result": [
+      "Dengan satu kali login, pengguna bisa meninjau pengajuan, memantau status secara real time, dan melihat riwayat approval.",
+      "With one sign-in, reviewers can check requests, track status in real time and review approval history."
+    ],
+    "steps": [
+      [
+        "Aplikasi",
+        "Apps"
+      ],
+      [
+        "Dashboard",
+        "Dashboard"
+      ],
+      [
+        "Riwayat",
+        "History"
+      ]
+    ]
   },
   {
     "slug": "medical",

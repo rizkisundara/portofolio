@@ -4,11 +4,21 @@ import { projects, type Pair, type Project } from "./data";
 function Text({value}: {value:Pair}) {
   return <><span lang="id">{value[0]}</span><span lang="en">{value[1]}</span></>
 }
+const projectVisuals: Record<string, { style: number; title: string }> = {
+  banking: { style: 0, title: "Transactions" },
+  approval: { style: 1, title: "Approvals" },
+  catatin: { style: 2, title: "catatin." },
+  lagakami: { style: 3, title: "LAGAKAMI" },
+  medical: { style: 4, title: "Case timeline" },
+  insurance: { style: 5, title: "Benefits" },
+  provider: { style: 6, title: "Provider portal" },
+};
+
 function Visual({p}:{p:Project}){
- const index=projects.indexOf(p);
- return <div className={'visual style'+index} aria-hidden="true">
+ const visual = projectVisuals[p.slug];
+ return <div className={'visual style'+visual.style} aria-hidden="true">
     <div className="mock">
-      <div className="mb"><b>{['Transactions','Approvals','catatin.','LAGAKAMI','Case timeline','Benefits','Provider portal'][index]}</b><span>● ● ●</span></div>
+      <div className="mb"><b>{visual.title}</b><span>● ● ●</span></div>
       {p.slug==='catatin'?<><b className="balance">Rp 4.280.000</b><div className="bars">{[22,38,32,57,42,73,66,93,72,98].map(n=><i key={n} className={'b'+n}/>)}</div></>
       :p.slug==='lagakami'?<div className="bracket"><div>A &nbsp; 2<br/>B &nbsp; 1</div><div>C &nbsp; 0<br/>D &nbsp; 2</div><div>A &nbsp; 2<br/>D &nbsp; 1</div><b>A</b></div>
       :p.steps.map((v,i)=><div key={v[1]} className="row"><i/><Text value={v}/><b/><small>{i===2?'•••':'✓'}</small></div>)}
